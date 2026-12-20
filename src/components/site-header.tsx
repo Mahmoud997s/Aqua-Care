@@ -26,13 +26,21 @@ export function SiteHeader() {
     <div className="chrome-top">
       <div className="announcement-bar">
         <div className="container announcement-bar__inner">
-          <span>
+          <span className="announcement-bar__text--desktop">
             {lang === "ar"
               ? "تحتاج استشارة فنية أو صيانة عاجلة؟ فريق الدعم الفني متاح 24 ساعة."
               : "Need urgent water treatment support? Our engineering team is available 24/7."}
           </span>
+          <span className="announcement-bar__text--mobile">
+            {lang === "ar" ? "دعم فني 24 ساعة" : "24/7 Technical Support"}
+          </span>
           <Link href="/contact" className="announcement-bar__link">
-            {lang === "ar" ? "تواصل مع فريقنا" : "Talk to Our Team"}
+            <span className="announcement-bar__text--desktop">
+              {lang === "ar" ? "تواصل مع فريقنا" : "Talk to Our Team"}
+            </span>
+            <span className="announcement-bar__text--mobile">
+              {lang === "ar" ? "تواصل مع فريقنا" : "Contact Us"}
+            </span>
           </Link>
         </div>
       </div>
