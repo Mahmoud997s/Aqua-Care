@@ -1,0 +1,54 @@
+# AQUA CARE For Water Treatment (أكوا كير لأنظمة معالجة المياه)
+
+> Egyptian B2B water treatment and desalination engineering company with 15+ years of field experience and 70+ documented installations across Egypt. AQUA CARE designs, supplies, installs, and maintains industrial Reverse Osmosis (RO) desalination plants (3 to 200 m³/day standard, custom builds up to 500 m³/day), deionized water systems, multi-stage filtration, water softeners, iron & manganese removal, water sterilization, and genuine spare parts.
+
+## Company Overview
+- **Brand Name**: AQUA CARE For Water Treatment (أكوا كير لأنظمة معالجة المياه)
+- **Headquarters**: Cairo — Mokattam, Middle Plateau, 4th District, Al-Batal St. off Central St., Khattab Tower, Egypt
+- **Experience**: 15+ years in industrial, agricultural, poultry, medical, and potable water treatment across Egypt
+- **Documented Portfolio**: 70 completed water treatment projects across Cairo, Giza, 6th of October, Alexandria Desert Road, Ismailia, Beheira / Wadi El-Natrun, Sharqia, Dakahlia, Qalyubia, Gharbia, Kafr El-Sheikh, Fayoum, Minya, Sohag, Qena, and Sinai
+- **After-Sales Care**: Original spare parts supply, scheduled preventive maintenance, operator training, and 24/7 technical support
+
+## Core Water Treatment Systems
+- **Reverse Osmosis (RO) Desalination Plants (`/products/ro-systems`)**: 9 standard brackish-water RO capacities from 3 to 200 m³/day (3, 5, 10, 25, 50, 75, 100, 150, 200 m³/day) handling feedwater salinity from 1,200 ppm up to 11,000 ppm TDS, with custom capacities up to 500 m³/day.
+- **Deionized & Distilled Water Systems (`/products/distilled-water`)**: 5 m³/day RO plant paired with a Mixed Bed ion-exchange polisher (up to 24 m³/day) delivering zero-TDS water for cosmetics, clinics, laboratories, and boilers.
+- **Multi-Stage Filtration Systems (`/products/filtration-systems`)**: 3 m³/hour and 10 m³/hour sand, activated carbon, and micron filtration units with automatic backwash control valves.
+- **Water Softener Systems (`/products/water-softeners`)**: Automatic resin-based ion-exchange softeners with brine regeneration tanks eliminating calcium and magnesium hardness to prevent scale.
+- **Iron & Manganese Removal Systems (`/products/iron-manganese`)**: Well-water filtration configured per water analysis using Birm, Green Sand, or DMI media to remove iron, manganese, hydrogen sulfide (H₂S), and arsenic.
+- **Water Sterilization Systems (`/products/sterilization-systems`)**: Chlorine dosing pumps (Cl), chemical-free stainless-steel UV chambers, and industrial ozone (O₃) generators.
+
+## Spare Parts & Consumables (`/products`)
+1. Feed & Backwash Pumps (طلمبات مبدئية)
+2. FRP Filter Pressure Vessels (فيزل فلتر)
+3. Automatic & Manual Control Valves (أنظمة الهدود)
+4. Filter Media & Resins — Activated Carbon, Ion-Exchange Resin, Iron Media (ميديا ومواد ترشيح)
+5. Vertical & Horizontal High-Pressure RO Pumps (طلمبات ضغط عالي)
+6. Electronic & Diaphragm Chemical Dosing Pumps (أنظمة الحقن الكيميائي)
+7. UV Chambers, Quartz Sleeves, Replacement Lamps & Ballasts (مكونات أنظمة التعقيم)
+8. Big-Blue Housings & Spun Micron Cartridges — 10", 20", 40" (خراطيش وهاوسنج ميكرونية)
+
+## Sectors Served
+- Poultry Farms (الإنتاج الداجني)
+- Livestock Farms (مزارع الإنتاج الحيواني)
+- Agriculture & Irrigation (الأراضي الزراعية والري)
+- Food & Beverage Factories (مصانع الأغذية والمشروبات)
+- Cosmetics Manufacturing (مصانع مستحضرات التجميل)
+- Hospitals & Medical Sector (المستشفيات والقطاع الطبي)
+- Charity & Community Drinking Water Projects (المؤسسات والأعمال الخيرية)
+
+## Key Pages
+- `/` — Homepage: overview of Aqua Care engineering approach, water treatment systems, values, featured projects, 4-stage treatment process, sectors served, and FAQ.
+- `/about` — About Aqua Care: 15+ years company history, engineering pillars, values, field teams, and after-sales support.
+- `/products` — Complete Catalog: filterable water treatment systems and all 8 spare-parts categories.
+- `/products/ro-systems` — Reverse Osmosis (RO) technical comparison table (3–200 m³/day) and model gallery.
+- `/products/distilled-water` — Deionization & Mixed Bed unit specifications.
+- `/products/filtration-systems` — 3 m³/h and 10 m³/h multi-media filtration specifications.
+- `/products/water-softeners` — Automatic water softener technical details.
+- `/products/iron-manganese` — Birm, Green Sand, and DMI comparison.
+- `/products/sterilization-systems` — Chlorine, UV, and Ozone disinfection options.
+- `/projects` — Searchable directory of 70 documented installations across Egypt.
+- `/contact` — Direct phone, WhatsApp, headquarters address, and engineering quote request form.
+
+## Contact
+- **Phone / WhatsApp**: +201098816777 / +201125407060
+- **Languages**: Arabic (RTL) & English (LTR)
