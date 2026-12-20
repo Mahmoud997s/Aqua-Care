@@ -8,7 +8,7 @@ export const metadata: Metadata = buildPageMetadata({
   description:
     "تعرّف على شركة أكوا كير لأنظمة معالجة وتحلية المياه: خبرة تتجاوز 15 عاماً في تصميم وتنفيذ محطات RO وخدمات ما بعد البيع والصيانة والدعم الفني 24 ساعة في مصر.",
   path: "/about",
-  image: "/images/banners/about-plant-banner.jpg",
+  image: "/og-cover.jpg",
   imageAlt: "منظومة معالجة وتحلية مياه متكاملة من شركة أكوا كير",
 });
 

@@ -9,7 +9,7 @@ export const metadata: Metadata = buildPageMetadata({
   description:
     "تواصل مع فريق أكوا كير الهندسي في المقطم، القاهرة لطلب عرض سعر لمحطات التناضح العكسي (RO) وأنظمة الفلترة والتعقيم وقطع الغيار والدعم الفني على مدار 24 ساعة.",
   path: "/contact",
-  image: "/images/team/team-field-banner.jpg",
+  image: "/og-cover.jpg",
   imageAlt: "فريق أكوا كير الهندسي للدعم الفني وعروض الأسعار في مصر",
 });
 

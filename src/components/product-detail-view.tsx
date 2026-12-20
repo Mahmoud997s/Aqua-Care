@@ -7,12 +7,12 @@ import { Icon } from "@/components/icon";
 import { useLanguage } from "@/components/language-provider";
 import { StaggerGrid, StaggerItem } from "@/components/reveal";
 import {
-  buildWhatsappUrl,
   catalogProducts,
   pick,
   roModels,
   type ProductItem,
 } from "@/data/catalog";
+import { buildWhatsAppUrl, useCurrentPageUrl } from "@/lib/whatsapp";
 
 type ProductDetailViewProps = {
   product: ProductItem;
@@ -20,13 +20,16 @@ type ProductDetailViewProps = {
 
 export function ProductDetailView({ product }: ProductDetailViewProps) {
   const { lang } = useLanguage();
+  const currentUrl = useCurrentPageUrl();
   const isRo = product.slug === "ro-systems";
   const related = catalogProducts.filter((item) => item.slug !== product.slug).slice(0, 3);
-  const whatsappUrl = buildWhatsappUrl(
-    lang === "ar"
-      ? `السلام عليكم، أرغب في عرض سعر ومواصفات فنية لـ: ${product.title.ar}`
-      : `Hello Aqua Care, I would like a quote and specs for: ${product.title.en}`,
-  );
+  const whatsappUrl = buildWhatsAppUrl({
+    lang,
+    itemName: pick(product.title, lang),
+    itemSpecs: pick(product.capacityRange, lang),
+    productSlug: product.slug,
+    currentUrl,
+  });
 
   return (
     <>
@@ -85,7 +88,7 @@ export function ProductDetailView({ product }: ProductDetailViewProps) {
               </div>
 
               <div className="rf-btn-row detail-actions">
-                <a href={whatsappUrl} target="_blank" rel="noreferrer" className="btn btn--dark">
+                <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" className="btn btn--dark">
                   {lang === "ar" ? "اطلب عرض سعر عبر واتساب" : "Get Quote on WhatsApp"}
                 </a>
                 <Link
@@ -101,7 +104,7 @@ export function ProductDetailView({ product }: ProductDetailViewProps) {
       </section>
 
       {isRo ? (
-        <section className="rf-section rf-section--stone">
+        <section className="rf-section rf-section--stone" id="ro-models">
           <div className="container">
             <div className="rf-split-head">
               <div>
@@ -137,11 +140,14 @@ export function ProductDetailView({ product }: ProductDetailViewProps) {
                 </thead>
                 <tbody>
                   {roModels.map((model) => {
-                    const modelWhatsapp = buildWhatsappUrl(
-                      lang === "ar"
-                        ? `السلام عليكم، أرغب في عرض سعر لمحطة RO بقدرة ${model.capacity.ar} (TDS حتى ${model.maxTds}).`
-                        : `Hello Aqua Care, please quote an RO plant rated at ${model.capacity.en} (Max TDS ${model.maxTds}).`,
-                    );
+                    const modelWhatsapp = buildWhatsAppUrl({
+                      lang,
+                      itemName: `${pick(product.title, lang)} — ${pick(model.capacity, lang)}`,
+                      itemSpecs: `TDS ${model.maxTds}, ${pick(model.membranes, lang)} (${pick(model.membraneSize, lang)})`,
+                      sectionId: "ro-models",
+                      productSlug: product.slug,
+                      currentUrl,
+                    });
                     return (
                       <tr key={model.capacityNum}>
                         <td className="data-table__client">{pick(model.capacity, lang)}</td>
@@ -150,7 +156,7 @@ export function ProductDetailView({ product }: ProductDetailViewProps) {
                         <td>{pick(model.membranes, lang)}</td>
                         <td>{pick(model.membraneSize, lang)}</td>
                         <td>
-                          <a href={modelWhatsapp} target="_blank" rel="noreferrer" className="btn btn--outline btn--sm">
+                          <a href={modelWhatsapp} target="_blank" rel="noopener noreferrer" className="btn btn--outline btn--sm">
                             {lang === "ar" ? "اطلب سعر" : "Quote"}
                           </a>
                         </td>

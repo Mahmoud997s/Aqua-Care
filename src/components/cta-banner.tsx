@@ -5,16 +5,23 @@ import Link from "next/link";
 import { useLanguage } from "@/components/language-provider";
 import { Reveal } from "@/components/reveal";
 import { companyInfo } from "@/data/catalog";
+import { buildWhatsAppUrl, useCurrentPageUrl } from "@/lib/whatsapp";
 
 export function CtaBanner() {
   const { lang } = useLanguage();
+  const currentUrl = useCurrentPageUrl();
+  const whatsappUrl = buildWhatsAppUrl({
+    lang,
+    sectionId: "cta",
+    currentUrl,
+  });
 
   return (
-    <section className="cta-section">
+    <section className="cta-section" id="cta">
       <Reveal className="container">
         <div className="cta-card">
           <Image
-            src="/images/banners/enterprise-plant-hero.jpg"
+            src="/images/banners/enterprise-plant-hero.webp"
             alt={
               lang === "ar"
                 ? "محطة تحلية مياه صناعية كبرى من أكوا كير"
@@ -52,6 +59,14 @@ export function CtaBanner() {
               <Link href="/contact" className="btn btn--white">
                 {lang === "ar" ? "اطلب عرض سعر" : "Request a Free Quote"}
               </Link>
+              <a
+                href={whatsappUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn btn--glass"
+              >
+                {lang === "ar" ? "تواصل عبر واتساب" : "Chat on WhatsApp"}
+              </a>
               <a
                 href={`tel:+2${companyInfo.phones[0]}`}
                 className="btn btn--glass"

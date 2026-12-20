@@ -10,7 +10,7 @@ export const metadata: Metadata = buildPageMetadata({
   description:
     "تصفح كاتالوج أكوا كير الكامل: محطات التناضح العكسي (RO) من 3 حتى 200 م³/يوم، المياه المقطرة Mixed Bed، الفلترة 3 و10 م³/ساعة، إزالة العسر والحديد، التعقيم، وقطع الغيار الأصلية.",
   path: "/products",
-  image: "/images/banners/hero-plant-2.jpg",
+  image: "/og-cover.jpg",
   imageAlt: "كاتالوج محطات التناضح العكسي وأنظمة معالجة المياه من أكوا كير",
 });
 

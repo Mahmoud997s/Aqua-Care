@@ -4,21 +4,21 @@ import Image from "next/image";
 import Link from "next/link";
 import { useLanguage } from "@/components/language-provider";
 import {
-  buildWhatsappUrl,
   catalogProducts,
   companyInfo,
   navigationLinks,
   pick,
 } from "@/data/catalog";
+import { buildWhatsAppUrl, useCurrentPageUrl } from "@/lib/whatsapp";
 
 export function SiteFooter() {
   const { lang } = useLanguage();
+  const currentUrl = useCurrentPageUrl();
   const logoSrc = lang === "ar" ? "/brand/aquacare-header-ar.svg" : "/brand/aquacare-header-en.svg";
-  const whatsappHref = buildWhatsappUrl(
-    lang === "ar"
-      ? "السلام عليكم، أرغب في الاستفسار عن أنظمة معالجة المياه من أكوا كير."
-      : "Hello Aqua Care, I would like to inquire about your water treatment systems.",
-  );
+  const whatsappHref = buildWhatsAppUrl({
+    lang,
+    currentUrl,
+  });
 
   return (
     <footer className="site-footer">
@@ -67,7 +67,7 @@ export function SiteFooter() {
               </li>
               <li className="footer-contact-list__addr">{pick(companyInfo.address, lang)}</li>
               <li>
-                <a href={whatsappHref} target="_blank" rel="noreferrer" className="footer-accent-link">
+                <a href={whatsappHref} target="_blank" rel="noopener noreferrer" className="footer-accent-link">
                   {lang === "ar" ? "محادثة واتساب مباشرة ←" : "Direct WhatsApp Chat →"}
                 </a>
               </li>
@@ -85,7 +85,7 @@ export function SiteFooter() {
       </div>
 
       <div className="footer-wordmark" aria-hidden="true">
-        <Image src="/images/banners/hero-plant-1.jpg" alt="" fill loading="lazy" sizes="100vw" />
+        <Image src="/images/banners/hero-plant-1.webp" alt="" fill loading="lazy" sizes="100vw" />
         <div className="footer-wordmark__overlay" />
         <span className="footer-wordmark__text" dir="ltr">
           {companyInfo.wordmark}

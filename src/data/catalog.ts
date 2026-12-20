@@ -170,7 +170,7 @@ export const companyInfo = {
         ar: "مهندسون ذوو خبرة في تصميم وتشغيل محطات التحلية ومعالجة المياه، يتابعون التنفيذ خطوة بخطوة لضمان الكفاءة والجودة لكل قطاع.",
         en: "Experienced water engineers designing plants and supervising execution step by step to ensure reliable output for every sector.",
       },
-      image: "/images/team/team-engineers-logo.jpg",
+      image: "/images/team/team-engineers-logo.webp",
     },
     {
       title: { ar: "فريق فني مدرب", en: "Trained Field Technicians" },
@@ -178,7 +178,7 @@ export const companyInfo = {
         ar: "فنيون مدربون على أعلى مستوى في التركيب والتشغيل والصيانة الميدانية، يعملون بدقة واحترافية لحل أي تحدٍ تشغيلي بسرعة.",
         en: "Skilled field technicians handling installation, commissioning, and preventive maintenance with precision and fast turnaround.",
       },
-      image: "/images/team/team-technicians-logo.jpg",
+      image: "/images/team/team-technicians-logo.webp",
     },
     {
       title: { ar: "فريق متابعة وخدمة عملاء", en: "Follow-Up & Customer Care" },
@@ -186,7 +186,7 @@ export const companyInfo = {
         ar: "علاقتنا بالعميل لا تنتهي عند التسليم؛ قسم المتابعة وخدمة العملاء جاهز للرد على الاستفسارات وتقديم الدعم الفني المستمر.",
         en: "Our relationship continues after handover, with a dedicated support desk answering inquiries and coordinating ongoing care.",
       },
-      image: "/images/team/team-support-logo.jpg",
+      image: "/images/team/team-support-logo.webp",
     },
   ],
   afterSales: [
@@ -245,7 +245,7 @@ export const sectorsServed = [
     id: "poultry",
     index: "01",
     icon: "bird",
-    image: "/images/sectors/sector-poultry.jpg",
+    image: "/images/sectors/sector-poultry.webp",
     title: { ar: "الإنتاج الداجني", en: "Poultry Farms" },
     description: {
       ar: "توفير مياه آمنة ومتجددة تحافظ على صحة الطيور وتدعم استمرارية الإنتاج.",
@@ -256,7 +256,7 @@ export const sectorsServed = [
     id: "livestock",
     index: "02",
     icon: "shield",
-    image: "/images/sectors/sector-livestock.jpg",
+    image: "/images/sectors/sector-livestock.webp",
     title: { ar: "مزارع الإنتاج الحيواني", en: "Livestock Farms" },
     description: {
       ar: "توفير مياه نقية وصحية تساهم في رفع كفاءة الإنتاج الحيواني وضمان صحة القطيع.",
@@ -267,7 +267,7 @@ export const sectorsServed = [
     id: "agriculture",
     index: "03",
     icon: "sprout",
-    image: "/images/sectors/sector-agriculture.jpg",
+    image: "/images/sectors/sector-agriculture.webp",
     title: { ar: "الأراضي الزراعية والري", en: "Agriculture & Irrigation" },
     description: {
       ar: "أنظمة تحلية ومعالجة مياه تساعد على استدامة الموارد وتحسين جودة المحاصيل.",
@@ -278,7 +278,7 @@ export const sectorsServed = [
     id: "food",
     index: "04",
     icon: "factory",
-    image: "/images/sectors/sector-food-beverage.jpg",
+    image: "/images/sectors/sector-food-beverage.webp",
     title: { ar: "مصانع الأغذية والمشروبات", en: "Food & Beverage Plants" },
     description: {
       ar: "مياه نقية بمعايير عالمية تضمن جودة وسلامة المنتجات الغذائية.",
@@ -289,7 +289,7 @@ export const sectorsServed = [
     id: "cosmetics",
     index: "05",
     icon: "flask",
-    image: "/images/sectors/sector-cosmetics.jpg",
+    image: "/images/sectors/sector-cosmetics.webp",
     title: { ar: "مصانع مستحضرات التجميل", en: "Cosmetics Manufacturing" },
     description: {
       ar: "تكنولوجيا مياه نقية ومقطرة تلبي متطلبات التصنيع الدقيقة في مجال الكوزماتكس.",
@@ -300,7 +300,7 @@ export const sectorsServed = [
     id: "medical",
     index: "06",
     icon: "check",
-    image: "/images/sectors/sector-medical.jpg",
+    image: "/images/sectors/sector-medical.webp",
     title: { ar: "المستشفيات والقطاع الطبي", en: "Hospitals & Medical" },
     description: {
       ar: "حلول مائية معقمة وموثوقة لدعم الخدمات الصحية والعلاجية والعيادات.",
@@ -311,7 +311,7 @@ export const sectorsServed = [
     id: "charity",
     index: "07",
     icon: "water",
-    image: "/images/sectors/sector-charity.jpg",
+    image: "/images/sectors/sector-charity.webp",
     title: { ar: "المؤسسات والأعمال الخيرية", en: "Charity & Drinking Water" },
     description: {
       ar: "مشروعات متكاملة توفر مياه شرب نقية للمجتمعات والقرى الأكثر احتياجاً.",
@@ -328,7 +328,7 @@ export const roModels: readonly RoModel[] = [
     power: { ar: "2.5 ك.وات / الساعة", en: "2.5 kW/h" },
     membranes: { ar: "1 غشاء", en: "1 Membrane" },
     membraneSize: { ar: "2 بوصة", en: "2 inch" },
-    image: "/images/products/ro-3.jpg",
+    image: "/images/products/ro-3.webp",
   },
   {
     capacityNum: 5,
@@ -337,7 +337,7 @@ export const roModels: readonly RoModel[] = [
     power: { ar: "3 ك.وات / الساعة", en: "3 kW/h" },
     membranes: { ar: "1 غشاء", en: "1 Membrane" },
     membraneSize: { ar: "4 بوصة", en: "4 inch" },
-    image: "/images/products/ro-5.jpg",
+    image: "/images/products/ro-5.webp",
   },
   {
     capacityNum: 10,
@@ -346,7 +346,7 @@ export const roModels: readonly RoModel[] = [
     power: { ar: "3.5 ك.وات / الساعة", en: "3.5 kW/h" },
     membranes: { ar: "2 غشاء", en: "2 Membranes" },
     membraneSize: { ar: "4 بوصة", en: "4 inch" },
-    image: "/images/products/ro-10.jpg",
+    image: "/images/products/ro-10.webp",
   },
   {
     capacityNum: 25,
@@ -355,7 +355,7 @@ export const roModels: readonly RoModel[] = [
     power: { ar: "4.5 ك.وات / الساعة", en: "4.5 kW/h" },
     membranes: { ar: "5 أغشية", en: "5 Membranes" },
     membraneSize: { ar: "5 بوصة", en: "5 inch" },
-    image: "/images/products/ro-25.jpg",
+    image: "/images/products/ro-25.webp",
   },
   {
     capacityNum: 50,
@@ -364,7 +364,7 @@ export const roModels: readonly RoModel[] = [
     power: { ar: "7 ك.وات / الساعة", en: "7 kW/h" },
     membranes: { ar: "2 غشاء", en: "2 Membranes" },
     membraneSize: { ar: "8 بوصة", en: "8 inch" },
-    image: "/images/products/ro-50.jpg",
+    image: "/images/products/ro-50.webp",
   },
   {
     capacityNum: 75,
@@ -373,7 +373,7 @@ export const roModels: readonly RoModel[] = [
     power: { ar: "10 ك.وات / الساعة", en: "10 kW/h" },
     membranes: { ar: "3 أغشية", en: "3 Membranes" },
     membraneSize: { ar: "8 بوصة", en: "8 inch" },
-    image: "/images/products/ro-75.jpg",
+    image: "/images/products/ro-75.webp",
   },
   {
     capacityNum: 100,
@@ -382,7 +382,7 @@ export const roModels: readonly RoModel[] = [
     power: { ar: "10 ك.وات / الساعة", en: "10 kW/h" },
     membranes: { ar: "4 أغشية", en: "4 Membranes" },
     membraneSize: { ar: "8 بوصة", en: "8 inch" },
-    image: "/images/products/ro-100.jpg",
+    image: "/images/products/ro-100.webp",
   },
   {
     capacityNum: 150,
@@ -391,7 +391,7 @@ export const roModels: readonly RoModel[] = [
     power: { ar: "25 ك.وات / الساعة", en: "25 kW/h" },
     membranes: { ar: "6 أغشية", en: "6 Membranes" },
     membraneSize: { ar: "8 بوصة", en: "8 inch" },
-    image: "/images/products/ro-150.jpg",
+    image: "/images/products/ro-150.webp",
   },
   {
     capacityNum: 200,
@@ -400,7 +400,7 @@ export const roModels: readonly RoModel[] = [
     power: { ar: "35 ك.وات / الساعة", en: "35 kW/h" },
     membranes: { ar: "8 أغشية", en: "8 Membranes" },
     membraneSize: { ar: "8 بوصة", en: "8 inch" },
-    image: "/images/products/ro-200.jpg",
+    image: "/images/products/ro-200.webp",
   },
 ];
 
@@ -424,7 +424,7 @@ export const catalogProducts: readonly ProductItem[] = [
       ar: "3 – 200 م³/يوم",
       en: "3 – 200 m³/day",
     },
-    image: "/images/products/ro-200.jpg",
+    image: "/images/products/ro-200.webp",
     highlights: [
       { ar: "9 قدرات قياسية جاهزة من 3 حتى 200 م³/يوم", en: "9 standard models from 3 to 200 m³/day" },
       { ar: "تتحمل نسب أملاح (TDS) من 1,200 حتى 11,000 جزء في المليون", en: "Feedwater TDS tolerance from 1,200 to 11,000 ppm" },
@@ -457,7 +457,7 @@ export const catalogProducts: readonly ProductItem[] = [
       ar: "5 م³/يوم (وحتى 24 م³/يوم)",
       en: "5 m³/day (up to 24 m³/day)",
     },
-    image: "/images/products/di-5.jpg",
+    image: "/images/products/di-5.webp",
     highlights: [
       { ar: "قدرة إنتاجية قياسية 5 م³/يوم", en: "Standard 5 m³/day production capacity" },
       { ar: "أقصى نسبة أملاح دخول (TDS): 2,500 جزء في المليون", en: "Maximum inlet TDS: 2,500 ppm" },
@@ -507,7 +507,7 @@ export const catalogProducts: readonly ProductItem[] = [
       ar: "3 – 10 م³/ساعة",
       en: "3 – 10 m³/hour",
     },
-    image: "/images/products/filtration-10.jpg",
+    image: "/images/products/filtration-10.webp",
     highlights: [
       { ar: "إزالة الشوائب والعكارة والرواسب العالقة", en: "Removes suspended solids, silt, and turbidity" },
       { ar: "فلتر كربوني لإزالة الطعم والرائحة والكلور", en: "Activated carbon removes odor, taste, and chlorine" },
@@ -528,7 +528,7 @@ export const catalogProducts: readonly ProductItem[] = [
           ar: "فلتر رملي وكربوني وفلتر ميكروني ومضخة تغذية بقدرة 3 متر مكعب في الساعة.",
           en: "Sand, carbon, and micron filtration skid with feed pump rated at 3 m³/hour.",
         },
-        image: "/images/products/filtration-3.jpg",
+        image: "/images/products/filtration-3.webp",
         specs: [
           { label: { ar: "القدرة الإنتاجية", en: "Capacity" }, value: { ar: "3 م³/ساعة", en: "3 m³/hour" } },
           { label: { ar: "الوظيفة", en: "Function" }, value: { ar: "إزالة الشوائب والعكارة والرائحة والميكروبات", en: "Turbidity, sediment, odor, and microbe removal" } },
@@ -542,7 +542,7 @@ export const catalogProducts: readonly ProductItem[] = [
           ar: "وحدة فلترة عالية التدفق للمنشآت والمزارع بقدرة 10 متر مكعب في الساعة.",
           en: "High-flow sand and carbon filtration system rated at 10 m³/hour for farms and facilities.",
         },
-        image: "/images/products/filtration-10.jpg",
+        image: "/images/products/filtration-10.webp",
         specs: [
           { label: { ar: "القدرة الإنتاجية", en: "Capacity" }, value: { ar: "10 م³/ساعة", en: "10 m³/hour" } },
           { label: { ar: "الوظيفة", en: "Function" }, value: { ar: "إزالة الشوائب والعكارة والرائحة والميكروبات", en: "Turbidity, sediment, odor, and microbe removal" } },
@@ -570,7 +570,7 @@ export const catalogProducts: readonly ProductItem[] = [
       ar: "تصميم حسب التدفق ونسبة العسر",
       en: "Custom-sized by flow & hardness",
     },
-    image: "/images/products/softener.jpg",
+    image: "/images/products/softener.webp",
     highlights: [
       { ar: "إزالة أملاح الكالسيوم والمغنيسيوم المسببة للعسورة", en: "Removes calcium and magnesium hardness ions" },
       { ar: "حماية الغلايات وخطوط الإنتاج والمواسير من التكلس", en: "Protects boilers, heaters, and piping from scaling" },
@@ -618,7 +618,7 @@ export const catalogProducts: readonly ProductItem[] = [
       ar: "تحديد النظام والقدرة حسب التحليل",
       en: "Configured per lab analysis",
     },
-    image: "/images/products/iron-manganese.jpg",
+    image: "/images/products/iron-manganese.webp",
     highlights: [
       { ar: "ثلاث تقنيات معتمدة: Birm وGreen Sand وDMI", en: "Three proven media options: Birm, Green Sand, and DMI" },
       { ar: "إزالة الحديد والمنجنيز المذاب وكبريتيد الهيدروجين", en: "Removes dissolved iron, manganese, and H₂S odor" },
@@ -689,7 +689,7 @@ export const catalogProducts: readonly ProductItem[] = [
       ar: "تحديد القدرة حسب التدفق والاستخدام",
       en: "Sized by flow rate & application",
     },
-    image: "/images/products/sterilization.jpg",
+    image: "/images/products/sterilization.webp",
     highlights: [
       { ar: "تعقيم بحقن الكلور عبر مضخات جرعات دقيقة وخزانات مخصصة", en: "Precision chlorine dosing pumps and chemical tanks" },
       { ar: "تعقيم بالأشعة فوق البنفسجية (UV) بدون إضافة مواد كيميائية", en: "Chemical-free stainless-steel UV disinfection" },
@@ -751,7 +751,7 @@ export const spareParts: readonly SparePartCategory[] = [
       ar: "طلمبات تغذية وغسيل عكسي ستانلس ستيل بقدرات وتدفقات متنوعة لتغذية الفلاتر والمحطات.",
       en: "Stainless-steel centrifugal feed and backwash pumps across multiple flow ratings.",
     },
-    image: "/images/spare-parts/spare-submersible.jpg",
+    image: "/images/spare-parts/spare-submersible.webp",
   },
   {
     id: "filter-vessels",
@@ -760,7 +760,7 @@ export const spareParts: readonly SparePartCategory[] = [
       ar: "أوعية فلاتر فيبرجلاس بمقاسات متعددة للفلاتر الرملية والكربونية وإزالة العسر والحديد.",
       en: "Fiberglass pressure vessels in graduated sizes for sand, carbon, softener, and iron units.",
     },
-    image: "/images/spare-parts/spare-vessels.jpg",
+    image: "/images/spare-parts/spare-vessels.webp",
   },
   {
     id: "control-valves",
@@ -769,7 +769,7 @@ export const spareParts: readonly SparePartCategory[] = [
       ar: "هدود تحكم أوتوماتيكية ويدوية للغسيل العكسي وتنشيط وحدات الفلترة والسوفتنر.",
       en: "Automatic digital and manual multiport valves for backwash and resin regeneration.",
     },
-    image: "/images/spare-parts/spare-valves.jpg",
+    image: "/images/spare-parts/spare-valves.webp",
   },
   {
     id: "filter-media",
@@ -778,7 +778,7 @@ export const spareParts: readonly SparePartCategory[] = [
       ar: "كربون نشط (Jacobi)، ريزين تبادل أيوني (Indion)، ووسائط إزالة الحديد (Clack / Birm).",
       en: "Activated carbon, ion-exchange resin, and certified iron-removal filtration media.",
     },
-    image: "/images/spare-parts/spare-media.jpg",
+    image: "/images/spare-parts/spare-media.webp",
   },
   {
     id: "high-pressure-pumps",
@@ -787,7 +787,7 @@ export const spareParts: readonly SparePartCategory[] = [
       ar: "طلمبات طرد مركزي متعددة المراحل (رأسية وأفقية) ستانلس ستيل لمحطات التناضح العكسي.",
       en: "Vertical and horizontal multistage stainless-steel high-pressure pumps for RO plants.",
     },
-    image: "/images/spare-parts/spare-highpressure.jpg",
+    image: "/images/spare-parts/spare-highpressure.webp",
   },
   {
     id: "dosing-systems",
@@ -796,7 +796,7 @@ export const spareParts: readonly SparePartCategory[] = [
       ar: "مضخات حقن رقمية وميكانيكية لحقن مانع الترسيب والكلور ومواد المعالجة الكيميائية.",
       en: "Digital and diaphragm dosing pumps for antiscalant, chlorine, and chemical treatment.",
     },
-    image: "/images/spare-parts/spare-dosing.jpg",
+    image: "/images/spare-parts/spare-dosing.webp",
   },
   {
     id: "sterilization-parts",
@@ -805,7 +805,7 @@ export const spareParts: readonly SparePartCategory[] = [
       ar: "وحدات ولمبات الأشعة فوق البنفسجية (UV)، كوارتز، وخزانات ومستهلكات التعقيم.",
       en: "Stainless UV chambers, replacement lamps, quartz sleeves, and electronic ballasts.",
     },
-    image: "/images/spare-parts/spare-sterilization.jpg",
+    image: "/images/spare-parts/spare-sterilization.webp",
   },
   {
     id: "cartridges",
@@ -814,7 +814,7 @@ export const spareParts: readonly SparePartCategory[] = [
       ar: "شمعات ترشيح ميكرونية بمقاسات 10 و20 و40 بوصة وهاوسنج مفرد ومتعدد.",
       en: "Big-Blue housings and spun polypropylene micron cartridges in 10\", 20\", and 40\" sizes.",
     },
-    image: "/images/spare-parts/spare-cartridges.jpg",
+    image: "/images/spare-parts/spare-cartridges.webp",
   },
 ];
 
@@ -919,7 +919,7 @@ export const faqItems: readonly { q: BiText; a: BiText }[] = [
 export const featuredProjectCards: readonly FeaturedProjectCard[] = [
   {
     id: "agri-500",
-    image: "/images/hero-and-hegazy.jpg",
+    image: "/images/hero-and-hegazy.webp",
     tag: { ar: "زراعي وحيواني", en: "Agriculture" },
     title: { ar: "محطات تحلية للأراضي الزراعية", en: "Agricultural Desalination Plants" },
     location: { ar: "إسكندرية الصحراوي والفيوم", en: "Alexandria Desert Rd & Fayoum" },
@@ -927,7 +927,7 @@ export const featuredProjectCards: readonly FeaturedProjectCard[] = [
   },
   {
     id: "poultry-300",
-    image: "/images/qena-poultry.jpg",
+    image: "/images/qena-poultry.webp",
     tag: { ar: "دواجن", en: "Poultry" },
     title: { ar: "الينا جروب ودلتا جروب والوطنية", en: "Elina, Delta Group & Al-Watania" },
     location: { ar: "إسكندرية الصحراوي", en: "Alexandria Desert Road" },
@@ -935,7 +935,7 @@ export const featuredProjectCards: readonly FeaturedProjectCard[] = [
   },
   {
     id: "qena-250",
-    image: "/images/banners/enterprise-plant-hero.jpg",
+    image: "/images/banners/enterprise-plant-hero.webp",
     tag: { ar: "صناعي وزراعي", en: "Industrial & Agri" },
     title: { ar: "محطة أستاذ محمد سعيد وأونست ريدي مكس", en: "Mohamed Saeed & Honest Ready Mix" },
     location: { ar: "قنا والشيخ زويد - العريش", en: "Qena & Sheikh Zuweid" },
@@ -1016,8 +1016,3 @@ export const projectsList: readonly ProjectRecord[] = [
   { id: 69, client: "محطة أستاذ محمد سعيد", clientEn: "Mr. Mohamed Saeed Station", capacity: "250 م³/يوم", capacityEn: "250 m³/day", location: "قنا", locationEn: "Qena", region: "قنا", regionEn: "Qena", sectorKey: "agriculture" },
   { id: 70, client: "محطة أستاذ مصطفى", clientEn: "Mr. Mostafa Station", capacity: "25 م³/يوم", capacityEn: "25 m³/day", location: "قنا", locationEn: "Qena", region: "قنا", regionEn: "Qena", sectorKey: "agriculture" },
 ];
-
-export function buildWhatsappUrl(message: string): string {
-  const num = companyInfo.whatsapp.replace(/\D/g, "");
-  return `https://wa.me/${num}?text=${encodeURIComponent(message)}`;
-}

@@ -1,6 +1,6 @@
 const readSetting = (value: string | undefined) => value?.trim() ?? "";
 
-const FALLBACK_SITE_URL = "https://aquacare-eg.com";
+const FALLBACK_SITE_URL = "https://aqua-care-plum.vercel.app";
 
 export function getSiteUrl(): string {
   const raw =

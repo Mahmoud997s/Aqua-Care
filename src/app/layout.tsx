@@ -4,9 +4,9 @@ import { MotionProvider } from "@/components/motion-provider";
 import { LanguageProvider } from "@/components/language-provider";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
-import { Icon } from "@/components/icon";
+import { FloatingWhatsApp } from "@/components/floating-whatsapp";
 import { JsonLd } from "@/components/json-ld";
-import { buildWhatsappUrl, companyInfo } from "@/data/catalog";
+import { companyInfo } from "@/data/catalog";
 import { buildOrganizationSchema, SITE_KEYWORDS } from "@/lib/seo";
 import { getSiteUrl } from "@/lib/site-config";
 import "./globals.css";
@@ -61,10 +61,11 @@ export const metadata: Metadata = {
       "محطات التناضح العكسي (RO) من 3 حتى 500 م³/يوم، أنظمة الفلترة والمياه المقطرة وإزالة العسر والحديد والتعقيم وقطع الغيار الأصلية بخبرة 15+ عاماً.",
     images: [
       {
-        url: "/images/banners/hero-plant-1.jpg",
-        width: 2720,
-        height: 1530,
-        alt: "محطة تحلية مياه صناعية من أكوا كير — AQUA CARE RO Desalination Plant",
+        url: `${siteUrl}/og-cover.jpg`,
+        width: 1200,
+        height: 630,
+        type: "image/jpeg",
+        alt: "أكوا كير لأنظمة معالجة وتحلية المياه — AQUA CARE Water Treatment",
       },
     ],
   },
@@ -73,7 +74,7 @@ export const metadata: Metadata = {
     title: "أكوا كير لأنظمة معالجة وتحلية المياه في مصر | AQUA CARE",
     description:
       "تصميم وتوريد وتركيب محطات التناضح العكسي (RO) وأنظمة معالجة المياه الصناعية والزراعية في مصر بخبرة تتجاوز 15 عاماً.",
-    images: ["/images/banners/hero-plant-1.jpg"],
+    images: [`${siteUrl}/og-cover.jpg`],
   },
   icons: {
     icon: [
@@ -89,8 +90,6 @@ export const metadata: Metadata = {
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
-  const whatsappHref = buildWhatsappUrl("السلام عليكم، أرغب في الاستفسار عن أنظمة معالجة المياه من أكوا كير.");
-
   return (
     <html lang="ar" dir="rtl" className={`${cairo.variable} ${inter.variable}`}>
       <body data-lang="ar">
@@ -100,16 +99,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
             <SiteHeader />
             <main id="top">{children}</main>
             <SiteFooter />
-            <a
-              className="floating-whatsapp"
-              href={whatsappHref}
-              target="_blank"
-              rel="noreferrer"
-              aria-label="WhatsApp"
-            >
-              <Icon name="water" />
-              <span>WhatsApp</span>
-            </a>
+            <FloatingWhatsApp />
           </LanguageProvider>
         </MotionProvider>
       </body>

@@ -8,7 +8,7 @@ export const metadata: Metadata = buildPageMetadata({
   description:
     "سجل موثق بأكثر من 70 مشروعاً لمحطات تحلية ومعالجة المياه (5 حتى 500 م³/يوم) منفذة بواسطة أكوا كير في مزارع الدواجن والمصانع والأراضي الزراعية والمشروعات الخيرية بمصر.",
   path: "/projects",
-  image: "/images/banners/enterprise-plant-hero.jpg",
+  image: "/og-cover.jpg",
   imageAlt: "مشاريع محطات تحلية ومعالجة المياه المنفذة بواسطة أكوا كير في مصر",
 });
 

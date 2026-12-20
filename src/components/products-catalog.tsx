@@ -8,12 +8,12 @@ import { CtaBanner } from "@/components/cta-banner";
 import { useLanguage } from "@/components/language-provider";
 import { EASE_SMOOTH, StaggerGrid, StaggerItem } from "@/components/reveal";
 import {
-  buildWhatsappUrl,
   catalogProducts,
   pick,
   spareParts,
   type ProductCategory,
 } from "@/data/catalog";
+import { buildWhatsAppUrl, useCurrentPageUrl } from "@/lib/whatsapp";
 
 type FilterValue = "all" | ProductCategory | "spare-parts";
 
@@ -29,6 +29,7 @@ const FILTERS: { value: FilterValue; label: { ar: string; en: string } }[] = [
 
 export function ProductsCatalog() {
   const { lang } = useLanguage();
+  const currentUrl = useCurrentPageUrl();
   const [activeFilter, setActiveFilter] = useState<FilterValue>("all");
 
   const showProducts = activeFilter !== "spare-parts";
@@ -97,11 +98,13 @@ export function ProductsCatalog() {
               {showProducts ? (
                 <StaggerGrid className="rf-services-grid catalog-grid-mt">
                   {filteredProducts.map((product) => {
-                    const quoteUrl = buildWhatsappUrl(
-                      lang === "ar"
-                        ? `السلام عليكم، أرغب في عرض سعر ومواصفات: ${product.title.ar}`
-                        : `Hello Aqua Care, I would like a quote for: ${product.title.en}`,
-                    );
+                    const quoteUrl = buildWhatsAppUrl({
+                      lang,
+                      itemName: pick(product.title, lang),
+                      itemSpecs: pick(product.capacityRange, lang),
+                      productSlug: product.slug,
+                      currentUrl,
+                    });
                     return (
                       <StaggerItem key={product.slug}>
                         <article className="rf-service-card rf-service-card--white">
@@ -128,7 +131,7 @@ export function ProductsCatalog() {
                               <Link href={`/products/${product.slug}`} className="btn btn--dark btn--sm">
                                 {lang === "ar" ? "التفاصيل" : "View Specs"}
                               </Link>
-                              <a href={quoteUrl} target="_blank" rel="noreferrer" className="btn btn--outline btn--sm">
+                              <a href={quoteUrl} target="_blank" rel="noopener noreferrer" className="btn btn--outline btn--sm">
                                 {lang === "ar" ? "اطلب سعر" : "Get Quote"}
                               </a>
                             </div>
@@ -141,7 +144,7 @@ export function ProductsCatalog() {
               ) : null}
 
               {showSpareParts ? (
-                <div className="spare-block">
+                <div className="spare-block" id="spare-parts">
                   <div className="rf-split-head">
                     <div>
                       <p className="eyebrow">
@@ -162,11 +165,12 @@ export function ProductsCatalog() {
 
                   <StaggerGrid className="spare-grid">
                     {spareParts.map((part) => {
-                      const inquiryUrl = buildWhatsappUrl(
-                        lang === "ar"
-                          ? `السلام عليكم، أرغب في الاستفسار عن توافر وسعر: ${part.title.ar}`
-                          : `Hello Aqua Care, please confirm availability and price for: ${part.title.en}`,
-                      );
+                      const inquiryUrl = buildWhatsAppUrl({
+                        lang,
+                        itemName: pick(part.title, lang),
+                        sectionId: "spare-parts",
+                        currentUrl,
+                      });
                       return (
                         <StaggerItem key={part.id}>
                           <article className="spare-card">
@@ -182,7 +186,7 @@ export function ProductsCatalog() {
                             <div className="spare-card__body">
                               <h3>{pick(part.title, lang)}</h3>
                               <p>{pick(part.description, lang)}</p>
-                              <a href={inquiryUrl} target="_blank" rel="noreferrer" className="rf-text-link">
+                              <a href={inquiryUrl} target="_blank" rel="noopener noreferrer" className="rf-text-link">
                                 <span className="rf-text-link__dot" aria-hidden="true" />
                                 <span>{lang === "ar" ? "استفسر عن السعر" : "Request Price"}</span>
                               </a>

@@ -43,11 +43,12 @@ export function buildPageMetadata({
   title,
   description,
   path,
-  image = "/images/banners/hero-plant-1.jpg",
+  image = "/og-cover.jpg",
   imageAlt = "أكوا كير لأنظمة معالجة وتحلية المياه — AQUA CARE Water Treatment",
 }: PageMetaInput): Metadata {
   const siteUrl = getSiteUrl();
   const url = path === "/" ? siteUrl : `${siteUrl}${path}`;
+  const ogImageUrl = /^https?:\/\//i.test(image) ? image : `${siteUrl}${image}`;
 
   return {
     title,
@@ -65,7 +66,10 @@ export function buildPageMetadata({
       type: "website",
       images: [
         {
-          url: image,
+          url: ogImageUrl,
+          width: 1200,
+          height: 630,
+          type: "image/jpeg",
           alt: imageAlt,
         },
       ],
@@ -74,7 +78,7 @@ export function buildPageMetadata({
       card: "summary_large_image",
       title,
       description,
-      images: [image],
+      images: [ogImageUrl],
     },
   };
 }
@@ -93,7 +97,7 @@ export function buildOrganizationSchema() {
         alternateName: [companyInfo.name.ar, "AQUA CARE", "أكوا كير لمعالجة المياه"],
         url: siteUrl,
         logo: `${siteUrl}/brand/aquacare-header-en.svg`,
-        image: `${siteUrl}/images/banners/hero-plant-1.jpg`,
+        image: `${siteUrl}/images/banners/hero-plant-1.webp`,
         description: `${companyInfo.shortDesc.en} ${companyInfo.shortDesc.ar}`,
         telephone: companyInfo.phones.map((p) => `+2${p}`),
         areaServed: {

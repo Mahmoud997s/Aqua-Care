@@ -66,7 +66,7 @@ export function AboutView() {
 
           <div className="rf-approach__media">
             <Image
-              src="/images/banners/about-plant-banner.jpg"
+              src="/images/banners/about-plant-banner.webp"
               alt={
                 lang === "ar"
                   ? "منظومة معالجة وتحلية مياه متكاملة من أكوا كير"
@@ -142,7 +142,7 @@ export function AboutView() {
 
           <div className="team-banner">
             <Image
-              src="/images/team/team-field-banner.jpg"
+              src="/images/team/team-field-banner.webp"
               alt={
                 lang === "ar"
                   ? "مهندسو أكوا كير أثناء معاينة وتشغيل محطة تحلية ميدانية"

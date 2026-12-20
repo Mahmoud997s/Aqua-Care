@@ -8,6 +8,7 @@ import { CtaBanner } from "@/components/cta-banner";
 import { Icon } from "@/components/icon";
 import { useLanguage } from "@/components/language-provider";
 import { EASE_SMOOTH, Reveal, StaggerGrid, StaggerItem } from "@/components/reveal";
+import { buildWhatsAppUrl, useCurrentPageUrl } from "@/lib/whatsapp";
 import {
   catalogProducts,
   companyInfo,
@@ -21,6 +22,7 @@ import {
 
 export function HomePage() {
   const { lang } = useLanguage();
+  const currentUrl = useCurrentPageUrl();
   const [openFaq, setOpenFaq] = useState<number>(0);
 
   return (
@@ -89,7 +91,7 @@ export function HomePage() {
           >
             <div className="rf-hero__photo rf-hero__photo--wide">
               <Image
-                src="/images/banners/hero-plant-1.jpg"
+                src="/images/banners/hero-plant-1.webp"
                 alt={
                   lang === "ar"
                     ? "محطة تحلية مياه صناعية متكاملة من أكوا كير داخل صالة التشغيل"
@@ -112,7 +114,7 @@ export function HomePage() {
 
             <div className="rf-hero__photo rf-hero__photo--studio">
               <Image
-                src="/images/banners/hero-plant-2.jpg"
+                src="/images/banners/hero-plant-2.webp"
                 alt={
                   lang === "ar"
                     ? "وحدة التناضح العكسي الصناعية (BWRO) من أكوا كير"
@@ -126,7 +128,7 @@ export function HomePage() {
 
             <div className="rf-hero__photo">
               <Image
-                src="/images/team/team-engineers-logo.jpg"
+                src="/images/team/team-engineers-logo.webp"
                 alt={
                   lang === "ar"
                     ? "فريق أكوا كير الهندسي المتخصص"
@@ -201,7 +203,7 @@ export function HomePage() {
 
             <div className="rf-approach__media">
               <Image
-                src="/images/banners/about-plant-banner.jpg"
+                src="/images/banners/about-plant-banner.webp"
                 alt={
                   lang === "ar"
                     ? "منظومة معالجة وتحلية مياه متكاملة من أكوا كير"
@@ -226,7 +228,7 @@ export function HomePage() {
 
       {/* 03 — PRODUCTS / SYSTEMS */}
       <Reveal>
-        <section className="rf-section rf-section--white rf-section--bt">
+        <section className="rf-section rf-section--white rf-section--bt" id="products">
           <div className="container">
             <div className="rf-split-head">
               <div>
@@ -275,10 +277,27 @@ export function HomePage() {
                         <Link href={`/products/${product.slug}`}>{pick(product.title, lang)}</Link>
                       </h3>
                       <p>{pick(product.shortDesc, lang)}</p>
-                      <Link href={`/products/${product.slug}`} className="rf-text-link">
-                        <span className="rf-text-link__dot" aria-hidden="true" />
-                        <span>{lang === "ar" ? "استعرض المواصفات" : "Learn More"}</span>
-                      </Link>
+                      <div className="rf-card-links">
+                        <Link href={`/products/${product.slug}`} className="rf-text-link">
+                          <span className="rf-text-link__dot" aria-hidden="true" />
+                          <span>{lang === "ar" ? "استعرض المواصفات" : "Learn More"}</span>
+                        </Link>
+                        <a
+                          href={buildWhatsAppUrl({
+                            lang,
+                            itemName: pick(product.title, lang),
+                            itemSpecs: pick(product.capacityRange, lang),
+                            sectionId: "products",
+                            productSlug: product.slug,
+                            currentUrl,
+                          })}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="rf-text-link rf-text-link--accent"
+                        >
+                          <span>{lang === "ar" ? "واتساب" : "WhatsApp"}</span>
+                        </a>
+                      </div>
                     </div>
                   </article>
                 </StaggerItem>
@@ -319,7 +338,7 @@ export function HomePage() {
               </h2>
               <div className="rf-why__media">
                 <Image
-                  src="/images/team/team-technicians-logo.jpg"
+                  src="/images/team/team-technicians-logo.webp"
                   alt={
                     lang === "ar"
                       ? "فنيو أكوا كير أثناء فحص وتشغيل المحطة"
@@ -466,7 +485,7 @@ export function HomePage() {
 
       {/* 07 — SECTORS SERVED */}
       <Reveal>
-        <section className="rf-section rf-section--white">
+        <section className="rf-section rf-section--white" id="sectors">
           <div className="container">
             <div className="rf-split-head">
               <div>
@@ -518,6 +537,20 @@ export function HomePage() {
                       </div>
                       <h3>{pick(sector.title, lang)}</h3>
                       <p>{pick(sector.description, lang)}</p>
+                      <a
+                        href={buildWhatsAppUrl({
+                          lang,
+                          itemName: pick(sector.title, lang),
+                          sectionId: "sectors",
+                          currentUrl,
+                        })}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="rf-text-link"
+                      >
+                        <span className="rf-text-link__dot" aria-hidden="true" />
+                        <span>{lang === "ar" ? "استفسر عبر واتساب" : "Inquire on WhatsApp"}</span>
+                      </a>
                     </div>
                   </article>
                 </StaggerItem>

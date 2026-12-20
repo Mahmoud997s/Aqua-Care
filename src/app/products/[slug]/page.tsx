@@ -22,7 +22,6 @@ export async function generateMetadata({ params }: ProductPageProps): Promise<Me
     title: `${product.title.ar} | ${product.title.en}`,
     description: `${product.shortDesc.ar} — ${product.capacityRange.ar}.`,
     path: `/products/${product.slug}`,
-    image: product.image,
     imageAlt: `${product.title.ar} — ${product.title.en}`,
   });
 }

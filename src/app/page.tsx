@@ -8,7 +8,7 @@ export const metadata: Metadata = buildPageMetadata({
   description:
     "تصميم وتنفيذ محطات تحلية المياه (التناضح العكسي RO من 3 حتى 500 م³/يوم) وأنظمة الفلترة والمياه المقطرة وإزالة العسر والحديد والتعقيم للمزارع والمصانع في مصر.",
   path: "/",
-  image: "/images/banners/hero-plant-1.jpg",
+  image: "/og-cover.jpg",
   imageAlt: "محطة تحلية مياه صناعية من أكوا كير — AQUA CARE Industrial RO Plant",
 });
 

@@ -6,14 +6,15 @@ import { AnimatePresence, motion } from "framer-motion";
 import { CustomSelect } from "@/components/custom-select";
 import { useLanguage } from "@/components/language-provider";
 import {
-  buildWhatsappUrl,
   catalogProducts,
   pick,
   sectorsServed,
 } from "@/data/catalog";
+import { buildRawWhatsAppUrl, useCurrentPageUrl } from "@/lib/whatsapp";
 
 export function ContactForm() {
   const { lang } = useLanguage();
+  const currentUrl = useCurrentPageUrl();
   const searchParams = useSearchParams();
   const preselectedSlug = searchParams.get("product") ?? "";
 
@@ -80,8 +81,9 @@ export function ContactForm() {
       lines.push(lang === "ar" ? `• الهاتف: ${phone.trim()}` : `• Phone: ${phone.trim()}`);
     if (notes.trim())
       lines.push(lang === "ar" ? `• ملاحظات: ${notes.trim()}` : `• Notes: ${notes.trim()}`);
+    lines.push(lang === "ar" ? `• رابط الصفحة: ${currentUrl}` : `• Page link: ${currentUrl}`);
     return lines.join("\n");
-  }, [lang, selectedProductLabel, selectedSectorLabel, capacity, location, name, phone, notes]);
+  }, [lang, selectedProductLabel, selectedSectorLabel, capacity, location, name, phone, notes, currentUrl]);
 
   const showToast = (text: string) => {
     setToast(text);
@@ -90,7 +92,7 @@ export function ContactForm() {
 
   const handleSubmit = (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault();
-    window.open(buildWhatsappUrl(message), "_blank", "noopener,noreferrer");
+    window.open(buildRawWhatsAppUrl(message), "_blank", "noopener,noreferrer");
   };
 
   const handleCopy = async () => {

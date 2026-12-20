@@ -5,15 +5,16 @@ import { Suspense } from "react";
 import { ContactForm } from "@/components/contact-form";
 import { Icon } from "@/components/icon";
 import { useLanguage } from "@/components/language-provider";
-import { buildWhatsappUrl, companyInfo, pick } from "@/data/catalog";
+import { companyInfo, pick } from "@/data/catalog";
+import { buildWhatsAppUrl, useCurrentPageUrl } from "@/lib/whatsapp";
 
 export function ContactView() {
   const { lang } = useLanguage();
-  const whatsappHref = buildWhatsappUrl(
-    lang === "ar"
-      ? "السلام عليكم، أرغب في الاستفسار وطلب عرض سعر من شركة أكوا كير."
-      : "Hello Aqua Care, I would like to request a quote.",
-  );
+  const currentUrl = useCurrentPageUrl();
+  const whatsappHref = buildWhatsAppUrl({
+    lang,
+    currentUrl,
+  });
 
   return (
     <>
@@ -87,7 +88,7 @@ export function ContactView() {
               </div>
             </div>
 
-            <a href={whatsappHref} target="_blank" rel="noreferrer" className="btn btn--dark btn--wide">
+            <a href={whatsappHref} target="_blank" rel="noopener noreferrer" className="btn btn--dark btn--wide">
               {lang === "ar" ? "محادثة واتساب مباشرة" : "Chat on WhatsApp"}
             </a>
           </aside>
